@@ -2,7 +2,7 @@
 
 Soy profesional en Aseguramiento de la Calidad con más de diez años de experiencia en la industria logística y de salud, liderando equipos y proyectos orientados a la mejora continua, cumplimiento normativo y transformación operativa.
 
-Actualmente me encuentro cursando la **Licenciatura en Ciencia de Datos** en **Universidad Siglo 21**, motivado por integrar la analítica avanzada en mis áreas de expertise y afrontar nuevos desafíos profesionales vinculados a la innovación, sustentabilidad y digitalización de procesos.
+Soy **Licenciado en Ciencia de Datos** motivado por integrar la analítica avanzada en mis áreas de expertise y afrontar nuevos desafíos profesionales vinculados a la innovación, sustentabilidad y digitalización de procesos.
 
 ---
 
@@ -16,7 +16,7 @@ Mi objetivo es combinar mi sólida experiencia en sistemas de gestión de calida
 
 - **Lenguajes:** Python (manejo de Pandas, Matplotlib, Seaborn), SQL
 - **Herramientas:** Git & GitHub, Jupyter Notebook, Power BI, Excel avanzado
-- **Normas & Sistemas:** ISO 9001, 14001, 45001, 13485, Buenas Prácticas de Distribución (GDP), ZenQMS, SAP
+- **Normas & Sistemas:** ISO 9001, 14001, 45001, 13485
 - **Idiomas:** Inglés (upper-intermediate), Portugués (avanzado)
 
 ---
